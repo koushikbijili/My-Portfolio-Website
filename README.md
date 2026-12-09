@@ -7,7 +7,7 @@ Built with a focus on scalability, reliability, and automated deployment workflo
 
 ## 🌐 Live Demo
 
-* https://koushikbijili.site
+* https://koushikbijili.in
 * https://my-portfolio-website-six-navy.vercel.app/
 
 ---
